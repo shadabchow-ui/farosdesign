@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "2027-teaser",
+  "product": "faros",
+  "title": "From Stone to Intelligence",
+  "status": "draft",
+  "release_label": "Coming 2027",
+  "duration_seconds": 30,
+  "aspect_ratio": "16:9",
+  "fps": 30,
+  "claims": [
+    {
+      "id": "index-goal",
+      "text": "100 billion web pages — our indexing goal.",
+      "type": "goal",
+      "status": "pending",
+      "evidence": "Owner-stated target; not a verified achieved metric."
+    },
+    {
+      "id": "release-year",
+      "text": "Coming 2027.",
+      "type": "planned",
+      "status": "pending",
+      "evidence": "Owner-stated planned launch window."
+    },
+    {
+      "id": "positioning",
+      "text": "An independent search engine for humans and AI.",
+      "type": "positioning",
+      "status": "pending",
+      "evidence": "Product positioning; verify before publication."
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "start": 0,
+      "end": 4,
+      "subject": "Cuneiform tablet",
+      "copy": "We began recording knowledge."
+    },
+    {
+      "id": "02",
+      "start": 4,
+      "end": 8,
+      "subject": "Papyrus and palm-leaf manuscripts",
+      "copy": "We preserved it."
+    },
+    {
+      "id": "03",
+      "start": 8,
+      "end": 12,
+      "subject": "Rosetta Stone and multilingual inscriptions",
+      "copy": "We learned to understand it."
+    },
+    {
+      "id": "04",
+      "start": 12,
+      "end": 15,
+      "subject": "Babylonian map and astrolabe",
+      "copy": "We explored beyond boundaries."
+    },
+    {
+      "id": "05",
+      "start": 15,
+      "end": 19,
+      "subject": "Quipu and ancient calculating mechanisms",
+      "copy": "We learned to organize it."
+    },
+    {
+      "id": "06",
+      "start": 19,
+      "end": 22,
+      "subject": "Abstract modern index",
+      "copy": "Now, we connect it."
+    },
+    {
+      "id": "07",
+      "start": 22,
+      "end": 26,
+      "subject": "Monumental limestone typography",
+      "copy": "100 billion web pages — our indexing goal.",
+      "claim_id": "index-goal"
+    },
+    {
+      "id": "08",
+      "start": 26,
+      "end": 30,
+      "subject": "Faros identity",
+      "copy": "Coming 2027.",
+      "claim_id": "release-year"
+    }
+  ],
+  "approvals": {
+    "creative": false,
+    "claims": false,
+    "rights": false,
+    "technical": false,
+    "owner": false
+  }
+}

@@ -1,0 +1,22 @@
+# Local media and secrets
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.aiff
+*.psd
+*.aep
+*.blend
+*.zip
+renders/
+working/
+exports/

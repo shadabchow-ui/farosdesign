@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "example",
+  "product": "example",
+  "title": "Example campaign",
+  "status": "draft",
+  "duration_seconds": 15,
+  "aspect_ratio": "16:9",
+  "fps": 30,
+  "claims": [],
+  "shots": [
+    {
+      "id": "01",
+      "start": 0,
+      "end": 15,
+      "subject": "Replace with approved concept",
+      "copy": "Draft title"
+    }
+  ],
+  "approvals": {
+    "creative": false,
+    "claims": false,
+    "rights": false,
+    "technical": false,
+    "owner": false
+  }
+}

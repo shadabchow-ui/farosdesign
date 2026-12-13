@@ -1,0 +1,3 @@
+# Asset catalog
+
+Use manifest.csv to register individual source items before commercial production. Museum collections are leads; verify item-level rights and any photography, attribution, trademark or cultural restrictions. Store downloaded files and masters externally, and use stable asset IDs plus SHA-256 checksums. Generated reconstructions must be labeled as such. No asset is approved merely by being listed here.

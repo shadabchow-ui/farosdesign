@@ -1,0 +1,3 @@
+# Studio agent instructions
+
+Read README, studio standards, product brand and campaign brief before editing. Preserve product separation. Do not imitate a competitor's distinctive campaign, invent performance claims, publish a campaign, purchase generation credits, or upload private assets without owner authorization. Treat prompts and generated media as drafts. Record provider, model, parameters, input asset IDs, rights, and review decisions. Use local validation before proposing changes. Never commit credentials or large media. Prefer small, reviewable commits. Keep the campaign manifest as source of truth for timing and approved copy. Report actual commands and results, not imagined renders.

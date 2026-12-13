@@ -1,0 +1,3 @@
+# New campaign template
+
+Copy this directory under campaigns/<product>/<campaign-id>. Edit campaign.json and write the creative brief, shot prompts and asset register. Use unique shot IDs and contiguous time intervals in seconds. Claims must be classified as goal, planned, positioning or achieved; achieved claims require evidence before approval. Populate all approval fields only after a human review. The validator checks metadata, not the truth of claims or actual video quality.
